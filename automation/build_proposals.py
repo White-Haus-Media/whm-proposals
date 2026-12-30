@@ -389,7 +389,7 @@ a{{text-decoration:none;color:inherit;transition:all .2s}}
 
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <div class="nav-logo-text">White Haus <em>Media</em></div>
+    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgMzgyIiBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogIDx0aXRsZT5XaGl0ZSBIYXVzIE1lZGlhPC90aXRsZT4KICA8ZyBpZD0id2hpdGUiPgogICAgPHBhdGggZD0iTTAgMGg0N2wxNiA0Nkw5MCAwbDI3IDQ2IDE2LTQ2aDQ0bC00MCAxMTFIOTlMODkgOTFsLTEwIDIwSDQxWiIvPgogICAgPHBhdGggZD0iTTE3NyAwaDQwdjM5aDE3VjBoNDB2MTExaC00MFY3MmgtMTd2MzloLTQwWk0yODAgMGgzOXYxMTFoLTM5Wk0zMjUgMGg4NHYzOWgtMjJ2NzJoLTQwVjM5aC0yMlpNNDE1IDBoODN2MzBoLTQ0djEyaDM5djI3aC0zOXYxMmg0NHYzMGgtODNaIi8+CiAgPC9nPgogIDxnIGlkPSJoYXVzIj4KICAgIDxwYXRoIGQ9Ik0xIDExOWg1MHY0MWgyOHYtNDFoNTB2MTI5SDc5di00Nkg1MXY0NkgxWiIvPgogICAgPHBhdGggZD0iTTEzMiAyNDhsNDYtMTI5aDU3bDQ2IDEyOWgtNTNsLTYtMTdoLTMybC02IDE3SDEzMlpNMjIyIDE4M2ExNiAxNiAwIDEgMC0zMiAwIDE2IDE2IDAgMSAwIDMyIDBaIi8+CiAgICA8cGF0aCBkPSJNMjY2IDExOWg0OHY3MGMwIDIxIDI4IDIxIDI4IDB2LTcwaDQ4djcyYzAgMzktMjYgNjAtNjIgNjBzLTYyLTIxLTYyLTYwWiIvPgogICAgPHBhdGggZD0iTTQ5MyAxMzF2MzljLTEzLTgtMjgtMTUtNDEtMTUtNiAwLTkgMi05IDUgMCAxMSA1NiA5IDU2IDQ4IDAgMjctMjMgNDMtNTUgNDMtMjAgMC0zNy02LTUwLTE0di00MGMxNyAxMSAzMyAxOCA0NiAxOCA2IDAgMTAtMiAxMC02IDAtMTItNTUtMTAtNTUtNDkgMC0yNyAyMS00MyA1Mi00MyAxOCAwIDM0IDUgNDYgMTRaIi8+CiAgPC9nPgogIDxnIGlkPSJtZWRpYSI+CiAgICA8cGF0aCBkPSJNMSAyNTdoNDBsMzAgNDAgMzAtNDBoNDB2MTI1SDk1di01NmwtMjQgMzItMjQtMzJ2NTZIMVpNMTQ3IDI1N2g4MXYzMWgtNDJ2MTRoMzh2MzFoLTM4djE3aDQydjMyaC04MVoiLz4KICAgIDxwYXRoIGQ9Ik0yMzQgMjU3aDQzYzc2IDAgNzYgMTI1IDAgMTI1aC00M1pNMjczIDI5NHY1MWgzYzI5IDAgMjktNTEgMC01MVoiLz4KICAgIDxwYXRoIGQ9Ik0zNDAgMjU3aDM5djEyNWgtMzlaTTM4MyAzODJsMzktMTI1aDM5bDM5IDEyNWgtNDJsLTQtMTdoLTI1bC00IDE3Wk00NDEgMzAwbC04IDM0aDE3WiIvPgogIDwvZz4KPC9zdmc+Cg==" width="55" height="42" alt="White Haus Media">
     <ul class="nav-links">
       <li><a href="#opportunity">Opportunity</a></li>
       <li><a href="#solution">Solution</a></li>
@@ -397,7 +397,7 @@ a{{text-decoration:none;color:inherit;transition:all .2s}}
       <li><a href="#roi">ROI</a></li>
       <li><a href="#investment">Investment</a></li>
     </ul>
-    <a href="https://calendly.com/whitehausmedia" target="_blank" class="nav-pill">Book a Call</a>
+    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dfk_JcJ6frJUVaOsri7HF1PLnJLFevDDQQFHfjZJN2MafF1g5dYqehMitcQqWB31PV0f_ahdg" target="_blank" class="nav-pill">Book a Call</a>
   </div>
 </nav>
 
@@ -594,7 +594,7 @@ a{{text-decoration:none;color:inherit;transition:all .2s}}
       <div class="p-list">
         {includes_html}
       </div>
-      <a href="https://calendly.com/whitehausmedia" target="_blank" class="p-cta">Book a Free Consultation</a>
+      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dfk_JcJ6frJUVaOsri7HF1PLnJLFevDDQQFHfjZJN2MafF1g5dYqehMitcQqWB31PV0f_ahdg" target="_blank" class="p-cta">Book a Free Consultation</a>
       <div class="p-note">No obligation — we&#8217;ll walk through everything together.</div>
     </div>
   </div>
@@ -619,7 +619,7 @@ a{{text-decoration:none;color:inherit;transition:all .2s}}
     <h2>Ready to see what&#8217;s possible?</h2>
     <p>Everything above is based on what we found. Book a free call and we&#8217;ll walk through it together — no pressure, just clarity on the scope.</p>
     <div class="cta-btns">
-      <a href="https://calendly.com/whitehausmedia" target="_blank" class="cta-primary">Book a Free Consultation</a>
+      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dfk_JcJ6frJUVaOsri7HF1PLnJLFevDDQQFHfjZJN2MafF1g5dYqehMitcQqWB31PV0f_ahdg" target="_blank" class="cta-primary">Book a Free Consultation</a>
       <a href="mailto:hello@whitehausmedia.com" class="cta-secondary">hello@whitehausmedia.com</a>
     </div>
   </div>
