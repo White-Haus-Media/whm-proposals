@@ -12,7 +12,7 @@ const path = require('path');
 
 const TEMPLATE_PATH = path.join(__dirname, 'proposal-template.html');
 const PROPOSALS_DIR = path.join(__dirname, '..', 'proposals');
-const BOOKING_URL = 'https://whitehausmedia.com/consultation/';
+const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dfk_JcJ6frJUVaOsri7HF1PLnJLFevDDQQFHfjZJN2MafF1g5dYqehMitcQqWB31PV0f_ahdg';
 const DEFAULT_DATE = 'April 2026';
 
 // ── Default daycare content ──────────────────────────────────────────────
@@ -90,7 +90,7 @@ function generate(prospect) {
     '{{PREPARED_FOR}}': d.preparedFor || d.companyName,
     '{{DATE}}': d.date || DEFAULT_DATE,
     '{{PRICE}}': d.price,
-    '{{BOOKING_URL}}': d.bookingUrl || BOOKING_URL,
+    '{{BOOKING_URL}}': BOOKING_URL,
     '{{AUDIENCE}}': d.audience || 'families',
     '{{PREVIEW_DOMAIN}}': d.previewDomain || d.slug.replace(/-/g, '') + '.com',
     '{{HERO_HEADLINE}}': d.heroHeadline,
