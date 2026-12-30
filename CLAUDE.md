@@ -80,7 +80,7 @@ The current template uses these placeholders (verified by grep):
 | `{{DEL_1}}` through `{{DEL_8}}` | Deliverable items — short single-line phrases (used in both deliverables grid and pricing list) |
 | `{{PREVIEW_DOMAIN}}` | URL string shown in the fake browser bar above the preview iframe |
 | `{{PRICE}}` | Build fee number only, no `$` (e.g. "797") |
-| `{{BOOKING_URL}}` | Calendly link, defaults to `https://calendly.com/whitehausmedia` |
+| `{{BOOKING_URL}}` | Use the White Haus Media Google appointment schedule for all new proposals. It checks both calendars. Use `https://calendar.google.com/calendar/appointments/schedules/AcZssZ0dfk_JcJ6frJUVaOsri7HF1PLnJLFevDDQQFHfjZJN2MafF1g5dYqehMitcQqWB31PV0f_ahdg` |
 
 Notes:
 - There are NO separate `{{DEL_X_DESC}}` fields. Deliverables are single-line phrases only.
